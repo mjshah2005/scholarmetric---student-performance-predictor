@@ -1,0 +1,6 @@
+{
+  "name": "ScholarMetric — Student Performance Predictor",
+  "description": "An AI/ML workbench that predicts student academic performance using supervised Regression and Classification models and diagnoses weak subjects with actionable study interventions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
